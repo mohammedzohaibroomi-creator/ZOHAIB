@@ -1,0 +1,6 @@
+{
+  "name": "MUSCLE MAFIA — Fuel Your Strength",
+  "description": "Premium multi-vendor gym supplements marketplace across India headquartered in Hyderabad. Shop authentic Whey Protein, Creatine, Pre-Workout, Mass Gainers, and fitness nutrition from verified sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
