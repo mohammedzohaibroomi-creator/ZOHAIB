@@ -44,7 +44,8 @@ app.use(
     },
   })
 );
-app.use('/assets/uploads', express.static(path.resolve(__dirname, 'public', 'assets', 'uploads')));
+app.use('/src/assets/images', express.static(path.resolve(__dirname, 'src', 'assets', 'images')));
+app.use('/assets', express.static(path.resolve(__dirname, 'public', 'assets')));
 
 app.use(paymentRouter);
 app.use(adminRouter);
